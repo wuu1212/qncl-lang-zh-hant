@@ -1,0 +1,18 @@
+{
+  "id": "lang-zh-hant",
+  "name": "繁體中文",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "description": "将 QnCL 界面切换为繁體中文。语言插件，纯静态译文，不执行代码。",
+  "author": "QnCL",
+  "permissions": [
+    "ui.language"
+  ],
+  "contributions": {
+    "language": {
+      "id": "zh-Hant",
+      "name": "繁體中文",
+      "file": "lang.json"
+    }
+  }
+}
